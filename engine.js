@@ -28,14 +28,14 @@ class Engine {
         this.scene.create(data);
     }
 
-    addChoice(action, data) {
+    addChoice(action, data, locationData) {
         let button = this.actionsContainer.appendChild(document.createElement("button"));
         button.innerText = action;
         button.onclick = () => {
             while(this.actionsContainer.firstChild) {
                 this.actionsContainer.removeChild(this.actionsContainer.firstChild)
             }
-            this.scene.handleChoice(data);
+            this.scene.handleChoice(data, locationData);
         }
     }
 
@@ -60,7 +60,7 @@ class Scene {
 
     update() { }
 
-    handleChoice(action) {
+    handleChoice(action, locationData) {
         console.warn('no choice handler on scene ', this);
     }
 }

@@ -1,58 +1,221 @@
 {
-    "Title": "Campus Life on the West Side",
-    "Credits": "Created by Adam Smith (amsmith@ucsc.edu).",
-    "InitialLocation": "Kresge",
+    "Title": "The Abandoned Subway",
+    "Credits": "Created by Aidan Ion (aion@ucsc.edu). Inspired by the very much not abandoned subway stations of my hometown, Toronto.",
+    "InitialLocation": "Locked Gate",
     "Locations": {
-        "Kresge": {
-            "Body": "This is Kresge College, lots of nice trees.",
+        "Locked Gate": {
+            "Body": "What was initially a fun, interesting urban exploration session has turned into a frankly very stressful endeavor. The gate you entered through locked behind you, and you can no longer open it, as hard as you try. Your goal is now to find a way to open it or look for another way out...",
+            "Body2": "You desperately rush back to the gate, and you shove the key into the keyhole, twisting it and... the gate opens! Maybe you'll be a bit more careful urban exploring next time...",
+            "Key": "N",
             "Choices": [
                 {
-                    "Text": "South",
-                    "Target": "Porter"
+                    "Text": "Step away from the gate",
+                    "Target": "Subway Tunnels"
                 }
+            ],
+            "Choices2": [
+
             ]
         },
-        "Porter": {
-            "Body": "This is Porter College, the trees are nice here too.",
+        "Subway Tunnels": {
+            "Body": "You walk into the empty, dusty subway tunnels. Hopefully the dust is a sign that there truly are no subway trains passing through here.",
             "Choices": [
                 {
-                    "Text": "North",
-                    "Target": "Kresge"
+                    "Text": "Enter the electrical closet on the elevated platform to your left.",
+                    "Target": "Electrical Closet"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Rachel Carson"
-                }
-            ]
-        },
-        "Rachel Carson": {
-            "Body": "Rachel Carson College, more sun and fewer trees.",
-            "Choices": [
-                {
-                    "Text": "North",
-                    "Target": "Porter"
+                    "Text": "Walk further through the tunnel, reaching the subway platform",
+                    "Target": "Subway Platform"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Oakes"
+                    "Text": "Return to the Gate",
+                    "Target": "Locked Gate"
                 }
             ]
         },
-        "Oakes": {
-            "Body": "Oakes College, even the buildings have tree bark on them.",
+        "Electrical Closet": {
+            "Body": "You try the doorknob annddd... the door opens! You walk into the room, taking note of all the old electrical equipment around. Suprisingly, it all seems intact - a rarity for these abandoned locations, where someone has usually taken some of the parts off to resell. While walking further into the room, you almost slip on a piece of paper - you pick it up. It seems to show a square in the middle of the paper with the number '1' inscribed within it. Interesting.",
             "Choices": [
                 {
-                    "Text": "North",
-                    "Target": "Rachel Carson"
-                },
-                {
-                    "Text": "South",
-                    "Target": "Beyond"
+                    "Text": "Go back",
+                    "Target": "Subway Tunnels"
                 }
             ]
         },
-        "Beyond": {
-            "Body": "Grass, don't forget to check for ticks!"
+        "Subway Platform": {
+            "Body": "You reach the platform. There's still some old, torn up ads on the walls and some benches scattered around. The tunnel to your right leads back towards the locked gate, and the one to your left is blocked off with yellow caution tape. Would probably be smart to not go that way and get even more lost... Theres also an opening in the wall leading to a set of stairs and a non-functioning escalator.",
+            "Choices": [
+                {
+                    "Text": "Go through the opening, up the stairs",
+                    "Target": "Subway Foyer"
+                },
+                {
+                    "Text": "Go through the tunnel on your right",
+                    "Target": "Subway Tunnels"
+                }
+            ]
+        },
+        "Subway Foyer": {
+            "Body": "You walk up the stairs, and reach the foyer! Theres many more places you can go from here - for instance, theres a group of service elevators straight ahead, and though you can't really tell from here, they might be functioning. To your left, theres a set of stairs under a sign reading 'NORTHBOUND EXIT', and an identical stairway to your right reading 'SOUTHBOUND EXIT'. Where to next...",
+            "Choices": [
+                {
+                    "Text": "Scale the Northbound Stairs",
+                    "Target": "Northbound 'Exit'"
+                },
+                {
+                    "Text": "Scale the Southbound Stairs",
+                    "Target": "Southbound 'Exit'"
+                },
+                {
+                    "Text": "Approach the Elevators",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "Go back to the Subway Platform",
+                    "Target": "Subway Platform"
+                }
+            ]
+        },
+        "Northbound 'Exit'": {
+            "Body": "You reach the top of the stairs. Theres a hallway that seems to go deeper into this underground complex to your left - there could possibly be an exit that way? Wouldn't hurt to check.",
+            "Choices": [
+                {
+                    "Text": "Enter the Hall",
+                    "Target": "Northbound Hall"
+                },
+                {
+                    "Text": "Go back down the stairs",
+                    "Target": "Subway Foyer"
+                }
+            ]
+        },
+        "Northbound Hall": {
+            "Body": "You begin walking through the hall. While walking, you take a moment to contemplate why this station could've closed. You think about how it would've looked like while it was open, full of people and noise. Upon reaching the end of the hallway, you see the entrance to another hall at about a 45 degree angle from where you currently stand, as well as a bathroom directly to your right.",
+            "Choices": [
+                {
+                    "Text": "Enter the Bathroom",
+                    "Target": "Bathroom"
+                },
+                {
+                    "Text": "Keep Walking",
+                    "Target": "False Exit"
+                },
+                {
+                    "Text": "Go back",
+                    "Target": "Northbound 'Exit'"
+                }
+            ]
+        },
+        "Bathroom": {
+            "Body": "You open the door to the bathroom, and it's suprisingly rather clean! You guess they cleaned it before closing the station. While walking further into the room, you notice a piece of paper in the trash bin. You grab it, and it seems to depict a square on the left side of the paper with the number 6 written in it. Interesting.",
+            "Choices": [
+                {
+                    "Text": "Return to the Hall",
+                    "Target": "Northbound Hall"
+                }
+            ]
+        },
+        "False Exit": {
+            "Body": "You continue down the hall and arrive at a sharp corner with a turn to the left. There's a sign above saying... Exit to mall! This could be your way out- wait, no, theres another wall blocking the way. Damn.",
+            "Choices": [
+                {
+                    "Text": "Walk back through the Hall",
+                    "Target": "Northbound Hall"
+                }
+            ]
+        },
+        "Southbound 'Exit'": {
+            "Body": "You reach the top of the stairs and where the exit should be... there's just a wall. You guess it was closed off around the time the subway station itself closed. Theres a bank on the other side of the room, and although its closed and the lights are off, the gaate closing it off has a small gap between itself and the floor. You could enter it through the doorway, if you really wanted to.",
+            "Choices": [
+                {
+                    "Text": "Enter the Bank",
+                    "Target": "Closed Bank"
+                },
+                {
+                    "Text": "Go back down the stairs",
+                    "Target": "Subway Foyer"
+                }
+            ]
+        },
+        "Closed Bank": {
+            "Body": "You lift up the gate and enter the bank. You take a quick look around you - the way further into the bank is definitively closed off, with there being a gate that does reach the bottom of the floor, and you can see a couple of ATMs around you. On closer inspection, one of the atms has a piece of paper hanging out of it - a paper with a square on the right side of the page, with the number 7 depicted inside of it.",
+            "Choices": [
+                {
+                    "Text": "Exit the Bank",
+                    "Target": "Southbound 'Exit'"
+                }
+            ]
+        },
+        "Elevators": {
+            "Body": "You approach the elevators, and notice a keypad with a red light above it next to a solitary down button. The keypad has space for three numbers, and the numbers 1 through 9 each have respective keys below the code display. If only you had a 3 digit code...",
+            "Body2": "Ding! You enter the code, and the elevator door opens.",
+            "Body3": "The keypad flashes and your input disappears. Seems like that was incorrect.",
+            "Body4": "You enter the number.",
+            "InitialVisit" : "Y",
+            "CodeInput": "",
+            "Choices": [
+                {
+                    "Text": "Turn back",
+                    "Target": "Subway Foyer"
+                },
+                {
+                    "Text": "1",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "2",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "3",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "4",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "5",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "6",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "7",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "8",
+                    "Target": "Elevators"
+                },
+                {
+                    "Text": "9",
+                    "Target": "Elevators"
+                }
+            ],
+            "Choices2": [
+                {
+                    "Text": "Enter the elevator and descend",
+                    "Target": "Service Room"
+                },
+                {
+                    "Text": "Go back",
+                    "Target": "Subway Foyer"
+                }
+            ] 
+        }, 
+        "Service Room": {
+            "Body": "Following a relatively scary elevator ride (This place IS abandoned, if it broke down, how would you get out??) you reach the service room. There's some construction supplies and... A key on the ground! This might work on the gate you entered from!",
+            "Choices": [
+                {
+                    "Text": "Go back up the elevator",
+                    "Target": "Elevators"
+                }
+            ]
         }
+
     }
 }
